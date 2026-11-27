@@ -5,6 +5,18 @@
 
 <h3>DevOps Engineer at TCS | AWS | Terraform | Ansible | Kubernetes | Docker | CI/CD | Automating Infrastructure & Application Deployments</h3>
 
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=MvvsnmDevops4122&style=for-the-badge&color=6366f1&label=PROFILE+VIEWS" />
+  <img src="https://img.shields.io/badge/IT_EXPERIENCE-4.5+_YEARS-2563EB?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/ENVIRONMENTS-DEV_•_QA_•_UAT_•_PROD-9333EA?style=for-the-badge" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-URL/">
+    <img src="https://img.shields.io/badge/LINKEDIN-LET'S_CONNECT-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
+
 <p>
   <img src="https://komarev.com/ghpvc/?username=MvvsnmDevops4122&label=Profile%20Views&color=6366F1&style=for-the-badge" />
   <img src="https://img.shields.io/badge/IT%20Experience-4.5%20Years-2563EB?style=for-the-badge" />
