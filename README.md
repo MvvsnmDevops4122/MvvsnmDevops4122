@@ -3,12 +3,11 @@
 
 <h1>Hi 👋, I'm MOLLETI VEERA VENKATA SATYANARAYANA</h1>
 
-<h3>DevOps Engineer | AWS | Terraform | Ansible | Kubernetes | Docker | Jenkins | Linux</h3>
+<h3>DevOps Engineer at TCS | AWS | Terraform | Ansible | Kubernetes | Docker | CI/CD | Automating Infrastructure & Application Deployments</h3>
 
 <p>
   <img src="https://komarev.com/ghpvc/?username=MvvsnmDevops4122&label=Profile%20Views&color=6366F1&style=for-the-badge" />
   <img src="https://img.shields.io/badge/IT%20Experience-4.5%20Years-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Microservices-55%2B-0891B2?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Environments-Dev%20%7C%20QA%20%7C%20UAT%20%7C%20Prod-7C3AED?style=for-the-badge" />
 </p>
 
