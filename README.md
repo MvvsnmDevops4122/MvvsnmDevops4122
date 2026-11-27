@@ -18,12 +18,6 @@
 </p>
 
 <p>
-  <img src="https://komarev.com/ghpvc/?username=MvvsnmDevops4122&label=Profile%20Views&color=6366F1&style=for-the-badge" />
-  <img src="https://img.shields.io/badge/IT%20Experience-4.5%20Years-2563EB?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Environments-Dev%20%7C%20QA%20%7C%20UAT%20%7C%20Prod-7C3AED?style=for-the-badge" />
-</p>
-
-<p>
   <a href="https://www.linkedin.com/in/satya-molleti/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
