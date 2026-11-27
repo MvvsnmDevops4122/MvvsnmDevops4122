@@ -25,7 +25,7 @@
 
 DevOps Engineer with **4.5 years of IT experience at Tata Consultancy Services (TCS)**, specializing in Cloud Infrastructure, Automation, Containerization, Kubernetes, CI/CD Automation, and Application Deployments.
 
-Currently strengthening my expertise in designing, implementing, and managing scalable cloud infrastructure using **AWS and Infrastructure as Code (Terraform)**. My technical skills include infrastructure provisioning, server configuration using Ansible, containerization with Docker, orchestration with Kubernetes, and CI/CD pipeline automation using Jenkins.
+Experienced in designing, implementing, and managing scalable cloud infrastructure using AWS and Infrastructure as Code (Terraform). Skilled in infrastructure provisioning, server configuration using Ansible, containerization with Docker, orchestration with Kubernetes, and CI/CD pipeline automation using Jenkins.
 
 I am passionate about improving system reliability, reducing manual effort through automation, and implementing DevOps best practices. My areas of focus also include Linux Administration, Cloud Security, Monitoring, and Troubleshooting, with the goal of enabling efficient software delivery and building reliable, scalable infrastructure.
 
